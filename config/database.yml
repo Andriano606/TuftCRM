@@ -90,6 +90,7 @@ production:
     database: tuft_crm_production
     username: tuft_crm
     password: <%= ENV["TUFT_CRM_DATABASE_PASSWORD"] %>
+    host: <%= ENV.fetch("DB_HOST", "localhost") %>
   cache:
     <<: *primary_production
     database: tuft_crm_production_cache
